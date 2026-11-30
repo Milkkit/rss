@@ -1,1 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Milkkit Project - Changelog</title>
+    <link>https://github.com/Milkkit</link>
+    <description>Official changelogs, legacy server software updates, and release notes for The Milkkit Project</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 30 Nov 2026 20:25:00 +0300</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/Milkkit/.github/main/portal/index.rss" rel="self" type="application/rss+xml" />
 
+    <!-- ADD NEW ENTRIES AT THE TOP -->
+    <item>
+      <title>The Milkkit Project - Portal &amp; RSS Feed Launch</title>
+      <link>https://github.com/Milkkit</link>
+      <guid isPermaLink="false">milkkit-portal-init-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 20:00:00 +0300</pubDate>
+      <description><![CDATA[
+        <p>Launched the official changelog RSS feed for The Milkkit Project.</p>
+      ]]></description>
+    </item>
+
+  </channel>
+</rss>
