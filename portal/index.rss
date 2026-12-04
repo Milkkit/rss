@@ -8,6 +8,19 @@
     <lastBuildDate>Mon, 30 Nov 2026 20:25:00 +0300</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/Milkkit/.github/main/portal/index.rss" rel="self" type="application/rss+xml" />
         <item>
+      <title>Iwahu has reached 214 downloads on Bukkit!</title>
+      <link></link>
+      <guid isPermaLink="false">milkkit-portal-init-2026-12-1</guid>
+      <pubDate>Fri, 4 Dec 2026 19:40:00 +0300</pubDate>
+      <description><![CDATA[
+        <p>Most downloaded plugins of Iwahu:
+            1st: Iwahu's Knockback Manager (with 110)
+            2nd: MCSS(with 80)
+            3rd: DuelManager(with 14)
+        </p>
+      ]]></description>
+    </item>
+        <item>
       <title>The Milkkit Project - Site Theme Colors Changed</title>
       <link></link>
       <guid isPermaLink="false">milkkit-portal-init-2026-12-1</guid>
